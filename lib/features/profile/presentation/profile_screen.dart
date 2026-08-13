@@ -1,0 +1,16 @@
+import 'package:flutter/material.dart';
+
+import '../../../core/widgets/placeholder_screen.dart';
+
+class ProfileScreen extends StatelessWidget {
+  const ProfileScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const PlaceholderScreen(
+      title: 'Profile',
+      subtitle: 'Your journeys, projects, and streaks are coming in Sprint 5.',
+      icon: Icons.person_rounded,
+    );
+  }
+}

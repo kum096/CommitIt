@@ -2,7 +2,21 @@
   "permissions": {
     "allow": [
       "Bash(flutter --version)",
-      "Bash(flutter pub *)"
+      "Bash(flutter pub *)",
+      "Bash(flutter devices *)",
+      "Bash(flutter analyze *)",
+      "Bash(flutter test *)",
+      "Bash(timeout 100 flutter run -d RFCRB1GNDVB --no-hot)",
+      "Bash(timeout 90 flutter build web --release)",
+      "Bash(pkill -f \"http.server 8734\")",
+      "Bash(supabase --version)",
+      "Read(//home/kum/**)",
+      "Bash(python3 -c ' *)",
+      "Bash(claude --version)",
+      "Bash(claude mcp *)",
+      "Bash(git check-ignore *)",
+      "Bash(git add *)",
+      "Bash(git reset *)"
     ]
   }
 }
